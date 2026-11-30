@@ -123,14 +123,14 @@
       "8": 15.8
     },
     "12": {
-      "1": 39.4,
+      "1": 54.5,
       "2": 7.74,
-      "3": 11.5,
+      "3": 38.8,
       "4": 50,
       "5": 55.44,
-      "6": 12.1,
+      "6": 51.64,
       "7": 50.24,
-      "8": 14.9
+      "8": 37
     }
   },
   "details": {
@@ -5087,7 +5087,7 @@
     "12": {
       "1": {
         "team": "Jordan Love Eats at McDonald's a Lot",
-        "total": 39.4,
+        "total": 54.5,
         "qbInterceptions": 0,
         "fumblesLost": 1,
         "passingTDs": 2,
@@ -5096,7 +5096,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 15,
         "longestTD": 3,
-        "totalYards": 471,
+        "totalYards": 622,
         "players": [
           {
             "position": "QB",
@@ -5114,7 +5114,7 @@
             "replacement": null,
             "scoringName": "Justin Jefferson",
             "playerId": "6794",
-            "points": 1.7,
+            "points": 7.4,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5134,7 +5134,7 @@
             "replacement": null,
             "scoringName": "Bijan Robinson",
             "playerId": "9509",
-            "points": 14.9,
+            "points": 24.3,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -5199,7 +5199,7 @@
       },
       "3": {
         "team": "Man, You Gotta be Fast to Play Defense",
-        "total": 11.5,
+        "total": 38.8,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 0,
@@ -5207,8 +5207,8 @@
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
         "qbRushingYards": 0,
-        "longestTD": 11,
-        "totalYards": 55,
+        "longestTD": 56,
+        "totalYards": 268,
         "players": [
           {
             "position": "QB",
@@ -5226,7 +5226,7 @@
             "replacement": null,
             "scoringName": "Jaxon Smith-Njigba",
             "playerId": "9488",
-            "points": 0,
+            "points": 19.8,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5246,7 +5246,7 @@
             "replacement": null,
             "scoringName": "Derrick Henry",
             "playerId": "3198",
-            "points": 1.1,
+            "points": 8.6,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -5367,16 +5367,16 @@
       },
       "6": {
         "team": "The Wrecking Crew",
-        "total": 12.1,
+        "total": 51.64,
         "qbInterceptions": 0,
         "fumblesLost": 0,
-        "passingTDs": 0,
-        "tightEndTDs": 0,
+        "passingTDs": 1,
+        "tightEndTDs": 1,
         "runningBackTDs": 0,
         "qbRushingTDs": 1,
-        "qbRushingYards": 17,
-        "longestTD": 5,
-        "totalYards": 127,
+        "qbRushingYards": 35,
+        "longestTD": 56,
+        "totalYards": 381,
         "players": [
           {
             "position": "QB",
@@ -5384,7 +5384,7 @@
             "replacement": null,
             "scoringName": "Joe Burrow",
             "playerId": "6770",
-            "points": 12.1,
+            "points": 19.14,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5394,7 +5394,7 @@
             "replacement": null,
             "scoringName": "Jaxon Smith-Njigba",
             "playerId": "9488",
-            "points": 0,
+            "points": 19.8,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5404,7 +5404,7 @@
             "replacement": null,
             "scoringName": "Trey McBride",
             "playerId": "8130",
-            "points": 0,
+            "points": 12.7,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5479,16 +5479,16 @@
       },
       "8": {
         "team": "aMerrickan Football 2",
-        "total": 14.9,
+        "total": 37,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 0,
-        "tightEndTDs": 0,
+        "tightEndTDs": 1,
         "runningBackTDs": 1,
         "qbRushingTDs": 0,
         "qbRushingYards": 0,
-        "longestTD": 3,
-        "totalYards": 89,
+        "longestTD": 6,
+        "totalYards": 250,
         "players": [
           {
             "position": "QB",
@@ -5516,7 +5516,7 @@
             "replacement": null,
             "scoringName": "Trey McBride",
             "playerId": "8130",
-            "points": 0,
+            "points": 12.7,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5526,7 +5526,7 @@
             "replacement": null,
             "scoringName": "Bijan Robinson",
             "playerId": "9509",
-            "points": 14.9,
+            "points": 24.3,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -5535,5 +5535,5 @@
       }
     }
   },
-  "updatedAt": "2026-11-29T18:55:31.815Z"
+  "updatedAt": "2026-11-30T01:09:51.674Z"
 }
