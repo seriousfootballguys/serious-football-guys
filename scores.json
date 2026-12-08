@@ -135,10 +135,10 @@
     "13": {
       "1": 58.26,
       "2": 62.68,
-      "3": 9.26,
+      "3": 12.46,
       "4": 28.16,
-      "5": 41.18,
-      "6": 22.64,
+      "5": 43.48,
+      "6": 25.84,
       "7": 68.38,
       "8": 20.6
     }
@@ -5659,7 +5659,7 @@
       },
       "3": {
         "team": "Man, You Gotta be Fast to Play Defense",
-        "total": 9.26,
+        "total": 12.46,
         "qbInterceptions": 2,
         "fumblesLost": 0,
         "passingTDs": 0,
@@ -5668,7 +5668,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 14,
         "longestTD": 0,
-        "totalYards": 226,
+        "totalYards": 258,
         "players": [
           {
             "position": "QB",
@@ -5686,7 +5686,7 @@
             "replacement": null,
             "scoringName": "Jaxon Smith-Njigba",
             "playerId": "9488",
-            "points": 0,
+            "points": 3.2,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5771,7 +5771,7 @@
       },
       "5": {
         "team": "The Banana Crew",
-        "total": 41.18,
+        "total": 43.48,
         "qbInterceptions": 1,
         "fumblesLost": 0,
         "passingTDs": 2,
@@ -5780,7 +5780,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 70,
         "longestTD": 3,
-        "totalYards": 412,
+        "totalYards": 435,
         "players": [
           {
             "position": "QB",
@@ -5798,7 +5798,7 @@
             "replacement": null,
             "scoringName": "George Pickens",
             "playerId": "8137",
-            "points": 0,
+            "points": 2.3,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5827,7 +5827,7 @@
       },
       "6": {
         "team": "The Wrecking Crew",
-        "total": 22.64,
+        "total": 25.84,
         "qbInterceptions": 1,
         "fumblesLost": 1,
         "passingTDs": 0,
@@ -5836,7 +5836,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 0,
         "longestTD": 29,
-        "totalYards": 370,
+        "totalYards": 402,
         "players": [
           {
             "position": "QB",
@@ -5854,7 +5854,7 @@
             "replacement": null,
             "scoringName": "Jaxon Smith-Njigba",
             "playerId": "9488",
-            "points": 0,
+            "points": 3.2,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5995,5 +5995,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-07T23:25:35.786Z"
+  "updatedAt": "2026-12-08T08:27:49.190Z"
 }
