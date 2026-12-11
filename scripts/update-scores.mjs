@@ -38,11 +38,16 @@ const injuryReplacements = {
   },
   "6": {
     "Saquon Barkley": "Dameon Pierce"
-  },
-  "7": {
-    "De'Von Achane": "Ollie Gordon"
   }
 };
+
+// Gordon took over in Week 7 and stayed through the end of the regular season.
+for (let week = 7; week <= MAX_LEAGUE_WEEK; week++) {
+  injuryReplacements[week] = {
+    ...injuryReplacements[week],
+    "De'Von Achane": "Ollie Gordon"
+  };
+}
 
 const inGameInjuryAdditions = {
   "2": {
