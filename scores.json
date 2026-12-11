@@ -103,10 +103,10 @@
       "8": 69.36
     },
     "10": {
-      "1": 21.1,
-      "2": 48.24,
-      "3": 54.96,
-      "4": 0,
+      "1": 31.1,
+      "2": 58.24,
+      "3": 64.96,
+      "4": 10,
       "5": 94.84,
       "6": 71.46,
       "7": 85.44,
@@ -4197,7 +4197,7 @@
     "10": {
       "1": {
         "team": "Jordan Love Eats at McDonald's a Lot",
-        "total": 21.1,
+        "total": 31.1,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 0,
@@ -4249,11 +4249,11 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 0
+        "bonus": 10
       },
       "2": {
         "team": "The Sparklers",
-        "total": 48.24,
+        "total": 58.24,
         "qbInterceptions": 1,
         "fumblesLost": 0,
         "passingTDs": 1,
@@ -4305,11 +4305,11 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 0
+        "bonus": 10
       },
       "3": {
         "team": "Man, You Gotta be Fast to Play Defense",
-        "total": 54.96,
+        "total": 64.96,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 0,
@@ -4361,11 +4361,11 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 0
+        "bonus": 10
       },
       "4": {
         "team": "The Roadrunners",
-        "total": 0,
+        "total": 10,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 0,
@@ -4417,7 +4417,7 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 0
+        "bonus": 10
       },
       "5": {
         "team": "The Banana Crew",
@@ -5997,6 +5997,6 @@
       }
     }
   },
-  "updatedAt": "2026-12-11T10:01:38.696Z",
+  "updatedAt": "2026-12-11T10:07:11.579Z",
   "finalizedThroughWeek": 13
 }
