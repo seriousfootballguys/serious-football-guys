@@ -47,41 +47,131 @@
 }
 
 #playoffBracket {
+  --bracket-gap: 36px;
+  --bracket-slot: 130px;
+  --bracket-line: #8ba8c8;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(3, minmax(235px, 1fr));
+  gap: var(--bracket-gap);
+  overflow-x: auto;
+  padding: 4px 4px 12px;
+}
+
+.bracket-scroll-note {
+  display: none;
+}
+
+.playoff-round {
+  display: grid;
+  grid-template-rows: 52px repeat(4, var(--bracket-slot));
+  align-items: center;
+}
+
+.playoff-round:nth-child(2) {
+  grid-template-rows: 52px repeat(2, calc(2 * var(--bracket-slot)));
+}
+
+.playoff-round:nth-child(3) {
+  grid-template-rows: 52px calc(4 * var(--bracket-slot));
 }
 
 .playoff-round h3 {
-  margin: 0 0 8px;
+  align-self: start;
+  margin: 0;
+  padding: 6px 10px;
+  background: #123f77;
+  border-bottom: 2px solid var(--bracket-line);
+  color: #fff;
+  font-size: 15px;
 }
 
 .playoff-round small {
   display: block;
-  margin-top: 4px;
+  margin-top: 2px;
+  color: #e7f1fb;
+  font-size: 11px;
+  font-weight: normal;
 }
 
 .playoff-game {
-  margin-bottom: 12px;
+  position: relative;
+  padding: 0;
+  border: 1px solid #b8ac88;
+  box-shadow: 3px 3px #000;
+}
+
+.playoff-round:last-child .playoff-game {
+  border: 2px solid #ffd36a;
 }
 
 .playoff-team {
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  padding: 5px 0;
+  gap: 10px;
+  padding: 7px 9px;
+  font-size: 13px;
+}
+
+.playoff-team + .playoff-team {
+  border-top: 1px solid #b8ac88;
+}
+
+.playoff-team span:last-child {
+  flex: none;
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
 }
 
 .playoff-winner {
+  background: #f9dd85;
   font-weight: bold;
 }
 
 .playoff-game .note {
-  margin-top: 5px;
+  padding: 5px 9px;
+  border-top: 1px solid #b8ac88;
+  background: #d8d0ae;
 }
 
-@media (max-width: 700px) {
-  #playoffBracket {
-    grid-template-columns: 1fr;
+.playoff-round:not(:last-child) .playoff-game::after {
+  --branch: calc(var(--bracket-slot) / 2);
+  position: absolute;
+  left: 100%;
+  width: calc(var(--bracket-gap) / 2 + 1px);
+  height: calc(var(--branch) + 1px);
+  border-right: 2px solid var(--bracket-line);
+  content: "";
+  pointer-events: none;
+}
+
+.playoff-round:nth-child(2) .playoff-game::after {
+  --branch: var(--bracket-slot);
+}
+
+.playoff-round .playoff-game:nth-of-type(odd)::after {
+  top: 50%;
+  border-top: 2px solid var(--bracket-line);
+}
+
+.playoff-round .playoff-game:nth-of-type(even)::after {
+  bottom: calc(50% - 2px);
+  border-bottom: 2px solid var(--bracket-line);
+}
+
+.playoff-round:not(:first-child) .playoff-game::before {
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  width: calc(var(--bracket-gap) / 2 + 1px);
+  border-top: 2px solid var(--bracket-line);
+  content: "";
+  pointer-events: none;
+}
+
+@media (max-width: 825px) {
+  .bracket-scroll-note {
+    display: block;
+    font-size: 12px;
   }
 }
