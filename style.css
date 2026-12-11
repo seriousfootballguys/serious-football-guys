@@ -37,3 +37,11 @@
 .standings-table th:nth-child(4) {
   text-align: center;
 }
+
+.playoffs-art {
+  display: block;
+  width: 100%;
+  max-width: 701px;
+  height: auto;
+  margin: 16px auto 0;
+}
