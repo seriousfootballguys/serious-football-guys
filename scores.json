@@ -137,10 +137,10 @@
       "2": 62.68,
       "3": 12.46,
       "4": 28.16,
-      "5": 43.48,
-      "6": 25.84,
-      "7": 68.38,
-      "8": 20.6
+      "5": 48.88,
+      "6": 29.44,
+      "7": 73.78,
+      "8": 45.6
     }
   },
   "details": {
@@ -5771,7 +5771,7 @@
       },
       "5": {
         "team": "The Banana Crew",
-        "total": 43.48,
+        "total": 48.88,
         "qbInterceptions": 1,
         "fumblesLost": 0,
         "passingTDs": 2,
@@ -5823,11 +5823,12 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 0
+        "bonus": 0,
+        "manualScoreAdjustment": 5.4
       },
       "6": {
         "team": "The Wrecking Crew",
-        "total": 25.84,
+        "total": 29.44,
         "qbInterceptions": 1,
         "fumblesLost": 1,
         "passingTDs": 0,
@@ -5879,11 +5880,12 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 0
+        "bonus": 0,
+        "manualScoreAdjustment": 3.6
       },
       "7": {
         "team": "aMerrickan Football 1",
-        "total": 68.38,
+        "total": 73.78,
         "qbInterceptions": 1,
         "fumblesLost": 0,
         "passingTDs": 2,
@@ -5935,11 +5937,12 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 10
+        "bonus": 10,
+        "manualScoreAdjustment": 5.4
       },
       "8": {
         "team": "aMerrickan Football 2",
-        "total": 20.6,
+        "total": 45.6,
         "qbInterceptions": 0,
         "fumblesLost": 1,
         "passingTDs": 0,
@@ -5991,9 +5994,11 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 0
+        "bonus": 0,
+        "manualScoreAdjustment": 25
       }
     }
   },
-  "updatedAt": "2026-12-11T01:32:12.876Z"
+  "updatedAt": "2026-12-11T01:32:12.876Z",
+  "finalizedThroughWeek": 13
 }

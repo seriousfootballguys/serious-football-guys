@@ -272,6 +272,27 @@ if (!league) {
   throw new Error("league.json could not be loaded");
 }
 
+const output =
+  (await readJSON("scores.json")) || {
+    season: SEASON,
+    scoring,
+    weeks: {},
+    details: {}
+  };
+
+const finalizedThroughWeek =
+  output.season === SEASON ? output.finalizedThroughWeek ?? 0 : 0;
+
+if (
+  finalizedThroughWeek >= MAX_LEAGUE_WEEK &&
+  Array.from({ length: MAX_LEAGUE_WEEK }, (_, index) => index + 1).every(
+    week => league.teams.every(team => Number.isFinite(output.weeks[week]?.[team.id]))
+  )
+) {
+  console.log("Regular-season scores are final.");
+  process.exit(0);
+}
+
 const nflState = await fetchJSON(
   "https://api.sleeper.app/v1/state/nfl"
 );
@@ -288,18 +309,17 @@ console.log(`Updating Weeks 1-${currentWeek}`);
 
 const playerIds = await getPlayerIds(league);
 
-const output =
-  (await readJSON("scores.json")) || {
-    season: SEASON,
-    scoring,
-    weeks: {},
-    details: {}
-  };
-
 output.season = SEASON;
 output.scoring = scoring;
 
 for (let week = 1; week <= currentWeek; week++) {
+  if (
+    week <= finalizedThroughWeek &&
+    league.teams.every(team => Number.isFinite(output.weeks[week]?.[team.id]))
+  ) {
+    continue;
+  }
+
   console.log(`Scoring Week ${week}...`);
 
   const rows = await getWeeklyStats(week);

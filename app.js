@@ -209,7 +209,7 @@ function renderStandings() {
   const currentWeek = Math.max(...scoredWeeks);
 
   scoredWeeks
-    .filter(week => week < currentWeek)
+    .filter(week => week < currentWeek || week <= scores.finalizedThroughWeek)
     .forEach(week => {
       const weekScores = scores.weeks[String(week)];
       const matchups = league.schedule[String(week)] || [];
