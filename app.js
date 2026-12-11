@@ -243,7 +243,7 @@ function renderStandings() {
       return b.points - a.points;
     });
 
-  container.innerHTML = `
+  const table = `
     <table>
       <thead>
         <tr>
@@ -265,6 +265,12 @@ function renderStandings() {
       </tbody>
     </table>
   `;
+  container.innerHTML = table;
+
+  const playoffSeeds = document.querySelector("#playoffSeeds");
+  if (playoffSeeds) {
+    playoffSeeds.innerHTML = table;
+  }
 }
 function startMusic() {
   themeMusic.play();

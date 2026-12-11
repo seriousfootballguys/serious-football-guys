@@ -1,6 +1,6 @@
 <!doctype html>
 <html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Serious Football Guys</title><link rel="stylesheet" href="style.css?v=standings2"></head>
+<title>The Serious Football Guys</title><link rel="stylesheet" href="style.css?v=playoffs1"></head>
 <body>
 <div class="ticker"><span>*** WELCOME TO THE WORLD WIDE WEB HOME OF THE SERIOUS FOOTBALL GUYS *** LIVE-ish FANTASY SCORING *** NO PPR ***</span></div>
 <header>
@@ -13,6 +13,7 @@
   <button data-view="teams">TEAMS</button>
   <button data-view="schedule">SCHEDULE</button>
 <button data-view="standings">STANDINGS</button>
+<button data-view="playoffs">PLAYOFFS</button>
 <button data-view="rules">RULES</button>
   <button id="musicToggle">▶ PLAY MUSIC</button>
 </nav>
@@ -45,7 +46,12 @@
     <b>LEAGUE STANDINGS</b>
     <span>W-L • POINTS</span>
   </div>
-  <div id="standingsTable"></div>
+  <div id="standingsTable" class="standings-table"></div>
+</section>
+<section id="playoffs" hidden>
+  <div class="bar"><b>PLAYOFFS</b><span>WEEKS 14–16</span></div>
+  <h2>Playoff seeding</h2>
+  <div id="playoffSeeds" class="standings-table">Loading standings…</div>
 </section>
 <section id="rules" hidden><div class="bar"><b>COMMISSIONER'S RULEBOOK</b><span>OFFICIAL</span></div>
 <div class="paper"><ol>
@@ -62,5 +68,5 @@
 </ol><p><b>Scoring-engine note:</b> the source rules do not define every classic-scoring value. The server therefore keeps those unspecified values in one editable <code>scoring</code> object.</p></div></section>
 </main>
 <footer>BEST VIEWED WITH A FOOTBALL NEARBY • © 2026 SFGFFL • <span class="blink">● ONLINE</span></footer>
-<script src="app.js?v=standings1"></script>
+<script src="app.js?v=playoffs1"></script>
 <!-- GitHub Pages redeploy -->
