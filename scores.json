@@ -86,7 +86,7 @@
       "1": 36.38,
       "2": 90.26,
       "3": 43.08,
-      "4": 51.48,
+      "4": 56.98,
       "5": 86.36,
       "6": 80.38,
       "7": 101.66,
@@ -96,7 +96,7 @@
       "1": 48.66,
       "2": 59.86,
       "3": 25.3,
-      "4": 44.56,
+      "4": 49.96,
       "5": 43.56,
       "6": 46.44,
       "7": 65.06,
@@ -110,27 +110,27 @@
       "5": 94.84,
       "6": 71.46,
       "7": 85.44,
-      "8": 20.42
+      "8": 28.52
     },
     "11": {
       "1": 31.94,
-      "2": 30.76,
+      "2": 31.16,
       "3": 44.74,
-      "4": 27.54,
-      "5": 54.76,
+      "4": 36.44,
+      "5": 55.16,
       "6": 32.4,
-      "7": 41.06,
+      "7": 41.46,
       "8": 15.8
     },
     "12": {
       "1": 54.5,
-      "2": 7.74,
+      "2": 21.04,
       "3": 38.8,
-      "4": 50,
-      "5": 55.44,
+      "4": 49.5,
+      "5": 68.74,
       "6": 62.94,
-      "7": 50.24,
-      "8": 37
+      "7": 63.54,
+      "8": 59.62
     },
     "13": {
       "1": 58.26,
@@ -3465,16 +3465,16 @@
       },
       "4": {
         "team": "The Roadrunners",
-        "total": 51.48,
+        "total": 56.98,
         "qbInterceptions": 0,
-        "fumblesLost": 0,
+        "fumblesLost": 1,
         "passingTDs": 1,
         "tightEndTDs": 0,
         "runningBackTDs": 3,
         "qbRushingTDs": 0,
         "qbRushingYards": 1,
         "longestTD": 5,
-        "totalYards": 383,
+        "totalYards": 448,
         "players": [
           {
             "position": "QB",
@@ -3499,10 +3499,10 @@
           {
             "position": "TE",
             "name": "Cole Kmet",
-            "replacement": null,
-            "scoringName": "Cole Kmet",
-            "playerId": "6826",
-            "points": 0,
+            "replacement": "Colston Loveland",
+            "scoringName": "Colston Loveland",
+            "playerId": "12517",
+            "points": 5.5,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -3915,7 +3915,7 @@
       },
       "4": {
         "team": "The Roadrunners",
-        "total": 44.56,
+        "total": 49.96,
         "qbInterceptions": 4,
         "fumblesLost": 1,
         "passingTDs": 2,
@@ -3924,7 +3924,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 16,
         "longestTD": 56,
-        "totalYards": 423,
+        "totalYards": 477,
         "players": [
           {
             "position": "QB",
@@ -3949,10 +3949,10 @@
           {
             "position": "TE",
             "name": "Cole Kmet",
-            "replacement": null,
-            "scoringName": "Cole Kmet",
-            "playerId": "6826",
-            "points": 0,
+            "replacement": "Colston Loveland",
+            "scoringName": "Colston Loveland",
+            "playerId": "12517",
+            "points": 5.4,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -4399,9 +4399,9 @@
           {
             "position": "TE",
             "name": "Cole Kmet",
-            "replacement": null,
-            "scoringName": "Cole Kmet",
-            "playerId": "6826",
+            "replacement": "Colston Loveland",
+            "scoringName": "Colston Loveland",
+            "playerId": "12517",
             "points": 0,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
@@ -4589,7 +4589,7 @@
       },
       "8": {
         "team": "aMerrickan Football 2",
-        "total": 20.42,
+        "total": 28.52,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 0,
@@ -4598,7 +4598,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 11,
         "longestTD": 3,
-        "totalYards": 173,
+        "totalYards": 254,
         "players": [
           {
             "position": "QB",
@@ -4613,10 +4613,10 @@
           {
             "position": "WR",
             "name": "Puka Nacua",
-            "replacement": null,
-            "scoringName": "Puka Nacua",
-            "playerId": "9493",
-            "points": 0,
+            "replacement": "Konata Mumpfield",
+            "scoringName": "Konata Mumpfield",
+            "playerId": "12718",
+            "points": 8.1,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -4703,7 +4703,7 @@
       },
       "2": {
         "team": "The Sparklers",
-        "total": 30.76,
+        "total": 31.16,
         "qbInterceptions": 2,
         "fumblesLost": 0,
         "passingTDs": 1,
@@ -4712,7 +4712,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 0,
         "longestTD": 38,
-        "totalYards": 410,
+        "totalYards": 414,
         "players": [
           {
             "position": "QB",
@@ -4737,10 +4737,10 @@
           {
             "position": "TE",
             "name": "Brock Bowers",
-            "replacement": null,
-            "scoringName": "Brock Bowers",
-            "playerId": "11604",
-            "points": 0,
+            "replacement": "Michael Mayer",
+            "scoringName": "Michael Mayer",
+            "playerId": "9482",
+            "points": 0.4,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -4815,16 +4815,16 @@
       },
       "4": {
         "team": "The Roadrunners",
-        "total": 27.54,
+        "total": 36.44,
         "qbInterceptions": 1,
         "fumblesLost": 1,
         "passingTDs": 2,
-        "tightEndTDs": 0,
+        "tightEndTDs": 1,
         "runningBackTDs": 1,
         "qbRushingTDs": 0,
         "qbRushingYards": 11,
-        "longestTD": 3,
-        "totalYards": 264,
+        "longestTD": 15,
+        "totalYards": 293,
         "players": [
           {
             "position": "QB",
@@ -4849,10 +4849,10 @@
           {
             "position": "TE",
             "name": "Cole Kmet",
-            "replacement": null,
-            "scoringName": "Cole Kmet",
-            "playerId": "6826",
-            "points": 0,
+            "replacement": "Colston Loveland",
+            "scoringName": "Colston Loveland",
+            "playerId": "12517",
+            "points": 8.9,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -4871,7 +4871,7 @@
       },
       "5": {
         "team": "The Banana Crew",
-        "total": 54.76,
+        "total": 55.16,
         "qbInterceptions": 2,
         "fumblesLost": 0,
         "passingTDs": 1,
@@ -4880,7 +4880,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 0,
         "longestTD": 10,
-        "totalYards": 530,
+        "totalYards": 534,
         "players": [
           {
             "position": "QB",
@@ -4905,10 +4905,10 @@
           {
             "position": "TE",
             "name": "Brock Bowers",
-            "replacement": null,
-            "scoringName": "Brock Bowers",
-            "playerId": "11604",
-            "points": 0,
+            "replacement": "Michael Mayer",
+            "scoringName": "Michael Mayer",
+            "playerId": "9482",
+            "points": 0.4,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -4983,7 +4983,7 @@
       },
       "7": {
         "team": "aMerrickan Football 1",
-        "total": 41.06,
+        "total": 41.46,
         "qbInterceptions": 2,
         "fumblesLost": 0,
         "passingTDs": 1,
@@ -4992,7 +4992,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 0,
         "longestTD": 4,
-        "totalYards": 453,
+        "totalYards": 457,
         "players": [
           {
             "position": "QB",
@@ -5017,10 +5017,10 @@
           {
             "position": "TE",
             "name": "Brock Bowers",
-            "replacement": null,
-            "scoringName": "Brock Bowers",
-            "playerId": "11604",
-            "points": 0,
+            "replacement": "Michael Mayer",
+            "scoringName": "Michael Mayer",
+            "playerId": "9482",
+            "points": 0.4,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5153,16 +5153,16 @@
       },
       "2": {
         "team": "The Sparklers",
-        "total": 7.74,
+        "total": 21.04,
         "qbInterceptions": 2,
         "fumblesLost": 0,
         "passingTDs": 0,
-        "tightEndTDs": 0,
+        "tightEndTDs": 1,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
         "qbRushingYards": 43,
-        "longestTD": 0,
-        "totalYards": 146,
+        "longestTD": 22,
+        "totalYards": 219,
         "players": [
           {
             "position": "QB",
@@ -5187,10 +5187,10 @@
           {
             "position": "TE",
             "name": "Brock Bowers",
-            "replacement": null,
-            "scoringName": "Brock Bowers",
-            "playerId": "11604",
-            "points": 0,
+            "replacement": "Michael Mayer",
+            "scoringName": "Michael Mayer",
+            "playerId": "9482",
+            "points": 13.3,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5265,16 +5265,16 @@
       },
       "4": {
         "team": "The Roadrunners",
-        "total": 50,
+        "total": 49.5,
         "qbInterceptions": 0,
-        "fumblesLost": 0,
+        "fumblesLost": 1,
         "passingTDs": 2,
         "tightEndTDs": 0,
         "runningBackTDs": 1,
         "qbRushingTDs": 0,
         "qbRushingYards": 15,
         "longestTD": 30,
-        "totalYards": 567,
+        "totalYards": 572,
         "players": [
           {
             "position": "QB",
@@ -5299,10 +5299,10 @@
           {
             "position": "TE",
             "name": "Cole Kmet",
-            "replacement": null,
-            "scoringName": "Cole Kmet",
-            "playerId": "6826",
-            "points": 0,
+            "replacement": "Colston Loveland",
+            "scoringName": "Colston Loveland",
+            "playerId": "12517",
+            "points": -0.5,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5321,16 +5321,16 @@
       },
       "5": {
         "team": "The Banana Crew",
-        "total": 55.44,
+        "total": 68.74,
         "qbInterceptions": 2,
         "fumblesLost": 0,
         "passingTDs": 0,
-        "tightEndTDs": 0,
+        "tightEndTDs": 1,
         "runningBackTDs": 3,
         "qbRushingTDs": 0,
         "qbRushingYards": 43,
         "longestTD": 70,
-        "totalYards": 443,
+        "totalYards": 516,
         "players": [
           {
             "position": "QB",
@@ -5355,10 +5355,10 @@
           {
             "position": "TE",
             "name": "Brock Bowers",
-            "replacement": null,
-            "scoringName": "Brock Bowers",
-            "playerId": "11604",
-            "points": 0,
+            "replacement": "Michael Mayer",
+            "scoringName": "Michael Mayer",
+            "playerId": "9482",
+            "points": 13.3,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5433,16 +5433,16 @@
       },
       "7": {
         "team": "aMerrickan Football 1",
-        "total": 50.24,
+        "total": 63.54,
         "qbInterceptions": 2,
         "fumblesLost": 0,
         "passingTDs": 0,
-        "tightEndTDs": 0,
+        "tightEndTDs": 1,
         "runningBackTDs": 3,
         "qbRushingTDs": 0,
         "qbRushingYards": 43,
         "longestTD": 70,
-        "totalYards": 391,
+        "totalYards": 464,
         "players": [
           {
             "position": "QB",
@@ -5467,10 +5467,10 @@
           {
             "position": "TE",
             "name": "Brock Bowers",
-            "replacement": null,
-            "scoringName": "Brock Bowers",
-            "playerId": "11604",
-            "points": 0,
+            "replacement": "Michael Mayer",
+            "scoringName": "Michael Mayer",
+            "playerId": "9482",
+            "points": 13.3,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5489,34 +5489,34 @@
       },
       "8": {
         "team": "aMerrickan Football 2",
-        "total": 37,
-        "qbInterceptions": 0,
+        "total": 59.62,
+        "qbInterceptions": 1,
         "fumblesLost": 0,
-        "passingTDs": 0,
+        "passingTDs": 2,
         "tightEndTDs": 1,
         "runningBackTDs": 1,
         "qbRushingTDs": 0,
-        "qbRushingYards": 0,
+        "qbRushingYards": 12,
         "longestTD": 6,
-        "totalYards": 250,
+        "totalYards": 519,
         "players": [
           {
             "position": "QB",
             "name": "Drake Maye",
-            "replacement": null,
-            "scoringName": "Drake Maye",
-            "playerId": "11564",
-            "points": 0,
+            "replacement": "Tommy DeVito",
+            "scoringName": "Tommy DeVito",
+            "playerId": "11292",
+            "points": 15.72,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
           {
             "position": "WR",
             "name": "Puka Nacua",
-            "replacement": null,
-            "scoringName": "Puka Nacua",
-            "playerId": "9493",
-            "points": 0,
+            "replacement": "Konata Mumpfield",
+            "scoringName": "Konata Mumpfield",
+            "playerId": "12718",
+            "points": 6.9,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5749,9 +5749,9 @@
           {
             "position": "TE",
             "name": "Cole Kmet",
-            "replacement": null,
-            "scoringName": "Cole Kmet",
-            "playerId": "6826",
+            "replacement": "Colston Loveland",
+            "scoringName": "Colston Loveland",
+            "playerId": "12517",
             "points": 0,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
@@ -5944,31 +5944,31 @@
         "total": 45.6,
         "qbInterceptions": 0,
         "fumblesLost": 1,
-        "passingTDs": 0,
+        "passingTDs": 2,
         "tightEndTDs": 1,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
-        "qbRushingYards": 0,
+        "qbRushingYards": 31,
         "longestTD": 29,
-        "totalYards": 156,
+        "totalYards": 485,
         "players": [
           {
             "position": "QB",
             "name": "Drake Maye",
-            "replacement": null,
-            "scoringName": "Drake Maye",
-            "playerId": "11564",
-            "points": 0,
+            "replacement": "Tommy DeVito",
+            "scoringName": "Tommy DeVito",
+            "playerId": "11292",
+            "points": 21.7,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
           {
             "position": "WR",
             "name": "Puka Nacua",
-            "replacement": null,
-            "scoringName": "Puka Nacua",
-            "playerId": "9493",
-            "points": 0,
+            "replacement": "Konata Mumpfield",
+            "scoringName": "Konata Mumpfield",
+            "playerId": "12718",
+            "points": 3.3,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -5993,11 +5993,10 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 0,
-        "manualScoreAdjustment": 25
+        "bonus": 0
       }
     }
   },
-  "updatedAt": "2026-12-11T09:57:48.669Z",
+  "updatedAt": "2026-12-11T10:01:38.696Z",
   "finalizedThroughWeek": 13
 }

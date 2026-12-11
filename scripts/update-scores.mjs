@@ -38,6 +38,31 @@ const injuryReplacements = {
   },
   "6": {
     "Saquon Barkley": "Dameon Pierce"
+  },
+  "8": {
+    "Cole Kmet": "Colston Loveland"
+  },
+  "9": {
+    "Cole Kmet": "Colston Loveland"
+  },
+  "10": {
+    "Cole Kmet": "Colston Loveland",
+    "Puka Nacua": "Konata Mumpfield"
+  },
+  "11": {
+    "Cole Kmet": "Colston Loveland",
+    "Brock Bowers": "Michael Mayer"
+  },
+  "12": {
+    "Cole Kmet": "Colston Loveland",
+    "Brock Bowers": "Michael Mayer",
+    "Puka Nacua": "Konata Mumpfield",
+    "Drake Maye": "Tommy DeVito"
+  },
+  "13": {
+    "Cole Kmet": "Colston Loveland",
+    "Puka Nacua": "Konata Mumpfield",
+    "Drake Maye": "Tommy DeVito"
   }
 };
 
