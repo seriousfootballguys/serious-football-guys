@@ -123,14 +123,14 @@
       "8": 15.8
     },
     "12": {
-      "1": 54.5,
-      "2": 21.04,
-      "3": 38.8,
-      "4": 49.5,
+      "1": 64.5,
+      "2": 31.04,
+      "3": 48.8,
+      "4": 59.5,
       "5": 68.74,
       "6": 62.94,
-      "7": 63.54,
-      "8": 59.62
+      "7": 73.54,
+      "8": 69.62
     },
     "13": {
       "1": 58.26,
@@ -5097,7 +5097,7 @@
     "12": {
       "1": {
         "team": "Jordan Love Eats at McDonald's a Lot",
-        "total": 54.5,
+        "total": 64.5,
         "qbInterceptions": 0,
         "fumblesLost": 1,
         "passingTDs": 2,
@@ -5149,11 +5149,11 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 0
+        "bonus": 10
       },
       "2": {
         "team": "The Sparklers",
-        "total": 21.04,
+        "total": 31.04,
         "qbInterceptions": 2,
         "fumblesLost": 0,
         "passingTDs": 0,
@@ -5205,11 +5205,11 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 0
+        "bonus": 10
       },
       "3": {
         "team": "Man, You Gotta be Fast to Play Defense",
-        "total": 38.8,
+        "total": 48.8,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 0,
@@ -5261,11 +5261,11 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 0
+        "bonus": 10
       },
       "4": {
         "team": "The Roadrunners",
-        "total": 49.5,
+        "total": 59.5,
         "qbInterceptions": 0,
         "fumblesLost": 1,
         "passingTDs": 2,
@@ -5317,7 +5317,7 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 0
+        "bonus": 10
       },
       "5": {
         "team": "The Banana Crew",
@@ -5433,7 +5433,7 @@
       },
       "7": {
         "team": "aMerrickan Football 1",
-        "total": 63.54,
+        "total": 73.54,
         "qbInterceptions": 2,
         "fumblesLost": 0,
         "passingTDs": 0,
@@ -5485,11 +5485,11 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 0
+        "bonus": 10
       },
       "8": {
         "team": "aMerrickan Football 2",
-        "total": 59.62,
+        "total": 69.62,
         "qbInterceptions": 1,
         "fumblesLost": 0,
         "passingTDs": 2,
@@ -5541,7 +5541,7 @@
             "injuryAdditionPoints": 0
           }
         ],
-        "bonus": 0
+        "bonus": 10
       }
     },
     "13": {
@@ -5997,6 +5997,6 @@
       }
     }
   },
-  "updatedAt": "2026-12-11T10:07:11.579Z",
+  "updatedAt": "2026-12-11T10:11:36.417Z",
   "finalizedThroughWeek": 13
 }

@@ -357,11 +357,22 @@
       "2": "Texas",
       "3": "Texas",
       "4": "Texas"
+    },
+    "12": {
+      "1": "Texas",
+      "2": "Texas",
+      "3": "Texas",
+      "4": "Texas",
+      "5": "Texas A&M",
+      "6": "Texas A&M",
+      "7": "Texas",
+      "8": "Texas"
     }
   },
 
   "bonusWinners": {
     "3": "LSU",
-    "10": "Texas"
+    "10": "Texas",
+    "12": "Texas"
   }
 }
