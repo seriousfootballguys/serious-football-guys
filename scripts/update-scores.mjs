@@ -1,7 +1,8 @@
 import fs from "node:fs/promises";
 
 const SEASON = 2026;
-const MAX_LEAGUE_WEEK = 13;
+const REGULAR_SEASON_END = 13;
+const PLAYOFF_END = 16;
 
 const scoring = {
   pass_yd: 1 / 25,
@@ -67,12 +68,17 @@ const injuryReplacements = {
 };
 
 // Gordon took over in Week 7 and stayed through the end of the regular season.
-for (let week = 7; week <= MAX_LEAGUE_WEEK; week++) {
+for (let week = 7; week <= REGULAR_SEASON_END; week++) {
   injuryReplacements[week] = {
     ...injuryReplacements[week],
     "De'Von Achane": "Ollie Gordon"
   };
 }
+
+const playoffInjuryReplacements = {
+  ...injuryReplacements[REGULAR_SEASON_END],
+  "Brock Bowers": "Michael Mayer"
+};
 
 const inGameInjuryAdditions = {
   "2": {
@@ -310,28 +316,25 @@ const output =
     details: {}
   };
 
+const previousOutput = JSON.stringify(output);
+
 const finalizedThroughWeek =
   output.season === SEASON ? output.finalizedThroughWeek ?? 0 : 0;
-
-if (
-  finalizedThroughWeek >= MAX_LEAGUE_WEEK &&
-  Array.from({ length: MAX_LEAGUE_WEEK }, (_, index) => index + 1).every(
-    week => league.teams.every(team => Number.isFinite(output.weeks[week]?.[team.id]))
-  )
-) {
-  console.log("Regular-season scores are final.");
-  process.exit(0);
-}
 
 const nflState = await fetchJSON(
   "https://api.sleeper.app/v1/state/nfl"
 );
 
+if (Number(nflState.season) !== SEASON) {
+  throw new Error(`Sleeper is reporting NFL season ${nflState.season}, expected ${SEASON}`);
+}
+
+const nflWeek = Number(nflState.week);
 const currentWeek = Math.max(
   1,
   Math.min(
-    MAX_LEAGUE_WEEK,
-    Number(nflState.week || 1)
+    PLAYOFF_END,
+    nflWeek || 1
   )
 );
 
@@ -353,10 +356,17 @@ for (let week = 1; week <= currentWeek; week++) {
   console.log(`Scoring Week ${week}...`);
 
   const rows = await getWeeklyStats(week);
+  if (week > REGULAR_SEASON_END && rows.length === 0) {
+    continue;
+  }
   const stats = makeStatMap(rows);
 
   output.weeks[String(week)] = {};
   output.details[String(week)] = {};
+
+  const replacements = week > REGULAR_SEASON_END
+    ? playoffInjuryReplacements
+    : injuryReplacements[week];
 
   for (const team of league.teams) {
     let total = 0;
@@ -373,7 +383,7 @@ let totalYards = 0;;
 
 for (const [position, name] of Object.entries(team.roster)) {
   const replacement =
-    injuryReplacements[String(week)]?.[name] || null;
+    replacements?.[name] || null;
 
   const scoringName = replacement || name;
   const playerId = playerIds[scoringName];
@@ -535,6 +545,17 @@ if (pickBonusWeeks.includes(String(week))) {
   }
 }
 }
+output.finalizedPlayoffWeeks = [14, 15, 16].filter(
+  week => week < nflWeek && league.teams.every(
+    team => Number.isFinite(output.weeks[week]?.[team.id])
+  )
+);
+
+if (JSON.stringify(output) === previousOutput) {
+  console.log("Scores are unchanged.");
+  process.exit(0);
+}
+
 output.updatedAt = new Date().toISOString();
 
 await fs.writeFile(

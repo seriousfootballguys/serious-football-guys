@@ -20,7 +20,9 @@ async function start() {
     league = await loadJSON("./league.json");
 
     try {
-      scores = await loadJSON("./scores.json");
+      scores = await loadJSON(
+        "https://raw.githubusercontent.com/seriousfootballguys/serious-football-guys/main/scores.json"
+      ).catch(() => loadJSON("./scores.json"));
     } catch {
       scores = null;
     }
@@ -194,6 +196,7 @@ function renderStandings() {
 
   league.teams.forEach(team => {
     standings[team.id] = {
+      id: team.id,
       name: team.name,
       wins: 0,
       losses: 0,
@@ -203,6 +206,7 @@ function renderStandings() {
   });
 
   const scoredWeeks = Object.keys(scores.weeks)
+    .filter(week => Object.hasOwn(league.schedule, week))
     .map(Number)
     .sort((a, b) => a - b);
 
@@ -271,6 +275,73 @@ function renderStandings() {
   if (playoffSeeds) {
     playoffSeeds.innerHTML = table;
   }
+  renderPlayoffBracket(rows);
+}
+
+function playoffTiebreaker(first, second) {
+  let wins = 0;
+  let points = 0;
+
+  for (const [week, matchups] of Object.entries(league.schedule)) {
+    if (!matchups.some(pair => pair.includes(first.id) && pair.includes(second.id))) continue;
+
+    const a = scores.weeks[week]?.[first.id];
+    const b = scores.weeks[week]?.[second.id];
+    if (!Number.isFinite(a) || !Number.isFinite(b)) continue;
+
+    wins += Math.sign(a - b);
+    points += Math.round(a * 100) - Math.round(b * 100);
+  }
+
+  return wins || points;
+}
+
+function renderPlayoffBracket(standings) {
+  const bracket = document.querySelector("#playoffBracket");
+  if (!bracket) return;
+
+  const seeds = standings.map((team, index) => ({ ...team, seed: index + 1 }));
+  let matchups = [[0, 7], [3, 4], [1, 6], [2, 5]].map(
+    pair => pair.map(index => seeds[index])
+  );
+
+  bracket.innerHTML = ["Quarterfinals", "Semifinals", "Championship"].map((title, index) => {
+    const week = 14 + index;
+    const final = scores.finalizedPlayoffWeeks?.includes(week);
+    const winners = [];
+
+    const cards = matchups.map(([first, second]) => {
+      const score = team => team && scores.weeks[week]?.[team.id];
+      const a = score(first);
+      const b = score(second);
+      const hasScores = Number.isFinite(a) && Number.isFinite(b);
+      const tied = hasScores && a === b;
+      const margin = final && hasScores ? (tied ? playoffTiebreaker(first, second) : a - b) : 0;
+      const winner = margin > 0 ? first : margin < 0 ? second : null;
+      winners.push(winner);
+
+      const status = !hasScores ? "Awaiting scores"
+        : !final ? "In progress"
+        : !winner ? "Tied · ruling pending"
+        : tied ? "Final · head-to-head tiebreaker" : "Final";
+      const teamRows = [first, second].map(team => `
+        <div class="playoff-team${team && team === winner ? " playoff-winner" : ""}">
+          <span>${team ? `#${team.seed} ${team.name}` : "TBD"}</span>
+          <span>${hasScores ? score(team).toFixed(2) : "—"}</span>
+        </div>`).join("");
+
+      return `<div class="card playoff-game">${teamRows}<div class="note">${status}</div></div>`;
+    }).join("");
+
+    matchups = [];
+    for (let i = 0; i + 1 < winners.length; i += 2) {
+      matchups.push([winners[i], winners[i + 1]]);
+    }
+
+    return `<section class="playoff-round" aria-label="${title}">
+      <h3>${title} <small>Week ${week}</small></h3>${cards}
+    </section>`;
+  }).join("");
 }
 function startMusic() {
   themeMusic.play();

@@ -45,3 +45,43 @@
   height: auto;
   margin: 16px auto 0;
 }
+
+#playoffBracket {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.playoff-round h3 {
+  margin: 0 0 8px;
+}
+
+.playoff-round small {
+  display: block;
+  margin-top: 4px;
+}
+
+.playoff-game {
+  margin-bottom: 12px;
+}
+
+.playoff-team {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 0;
+}
+
+.playoff-winner {
+  font-weight: bold;
+}
+
+.playoff-game .note {
+  margin-top: 5px;
+}
+
+@media (max-width: 700px) {
+  #playoffBracket {
+    grid-template-columns: 1fr;
+  }
+}
