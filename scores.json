@@ -144,12 +144,12 @@
     },
     "14": {
       "1": 37.58,
-      "2": 21.28,
+      "2": 51.94,
       "3": 80.08,
       "4": 29.98,
-      "5": 8.18,
+      "5": 38.84,
       "6": 50.78,
-      "7": 16.18,
+      "7": 46.84,
       "8": 20.92
     }
   },
@@ -6064,16 +6064,16 @@
       },
       "2": {
         "team": "The Sparklers",
-        "total": 21.28,
-        "qbInterceptions": 0,
+        "total": 51.94,
+        "qbInterceptions": 1,
         "fumblesLost": 0,
-        "passingTDs": 1,
+        "passingTDs": 4,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
-        "qbRushingTDs": 0,
-        "qbRushingYards": 0,
-        "longestTD": 0,
-        "totalYards": 195,
+        "qbRushingTDs": 1,
+        "qbRushingYards": 49,
+        "longestTD": 1,
+        "totalYards": 463,
         "players": [
           {
             "position": "QB",
@@ -6081,7 +6081,7 @@
             "replacement": null,
             "scoringName": "Josh Allen",
             "playerId": "4984",
-            "points": 5.48,
+            "points": 36.14,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6229,16 +6229,16 @@
       },
       "5": {
         "team": "The Banana Crew",
-        "total": 8.18,
-        "qbInterceptions": 0,
+        "total": 38.84,
+        "qbInterceptions": 1,
         "fumblesLost": 0,
-        "passingTDs": 1,
+        "passingTDs": 4,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
-        "qbRushingTDs": 0,
-        "qbRushingYards": 0,
-        "longestTD": 0,
-        "totalYards": 64,
+        "qbRushingTDs": 1,
+        "qbRushingYards": 49,
+        "longestTD": 1,
+        "totalYards": 332,
         "players": [
           {
             "position": "QB",
@@ -6246,7 +6246,7 @@
             "replacement": null,
             "scoringName": "Josh Allen",
             "playerId": "4984",
-            "points": 5.48,
+            "points": 36.14,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6339,16 +6339,16 @@
       },
       "7": {
         "team": "aMerrickan Football 1",
-        "total": 16.18,
-        "qbInterceptions": 0,
+        "total": 46.84,
+        "qbInterceptions": 1,
         "fumblesLost": 0,
-        "passingTDs": 1,
+        "passingTDs": 4,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
-        "qbRushingTDs": 0,
-        "qbRushingYards": 0,
-        "longestTD": 0,
-        "totalYards": 144,
+        "qbRushingTDs": 1,
+        "qbRushingYards": 49,
+        "longestTD": 1,
+        "totalYards": 412,
         "players": [
           {
             "position": "QB",
@@ -6356,7 +6356,7 @@
             "replacement": null,
             "scoringName": "Josh Allen",
             "playerId": "4984",
-            "points": 5.48,
+            "points": 36.14,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6449,7 +6449,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-14T02:13:17.893Z",
+  "updatedAt": "2026-12-14T04:43:38.308Z",
   "finalizedThroughWeek": 13,
   "finalizedPlayoffWeeks": []
 }
