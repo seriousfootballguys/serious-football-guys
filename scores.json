@@ -143,14 +143,14 @@
       "8": 45.6
     },
     "14": {
-      "1": 8.3,
-      "2": 0,
-      "3": 0,
-      "4": 0,
-      "5": 0,
-      "6": 0,
-      "7": 0,
-      "8": 4.82
+      "1": 37.58,
+      "2": 21.28,
+      "3": 80.08,
+      "4": 29.98,
+      "5": 8.18,
+      "6": 50.78,
+      "7": 16.18,
+      "8": 20.92
     }
   },
   "details": {
@@ -6009,16 +6009,16 @@
     "14": {
       "1": {
         "team": "Jordan Love Eats at McDonald's a Lot",
-        "total": 8.3,
-        "qbInterceptions": 0,
+        "total": 37.58,
+        "qbInterceptions": 1,
         "fumblesLost": 0,
-        "passingTDs": 0,
+        "passingTDs": 2,
         "tightEndTDs": 0,
-        "runningBackTDs": 0,
+        "runningBackTDs": 1,
         "qbRushingTDs": 0,
-        "qbRushingYards": 0,
-        "longestTD": 0,
-        "totalYards": 83,
+        "qbRushingYards": 20,
+        "longestTD": 1,
+        "totalYards": 379,
         "players": [
           {
             "position": "QB",
@@ -6026,7 +6026,7 @@
             "replacement": null,
             "scoringName": "Caleb Williams",
             "playerId": "11560",
-            "points": 0,
+            "points": 17.88,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6056,7 +6056,7 @@
             "replacement": null,
             "scoringName": "Bijan Robinson",
             "playerId": "9509",
-            "points": 0,
+            "points": 11.4,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -6064,16 +6064,16 @@
       },
       "2": {
         "team": "The Sparklers",
-        "total": 0,
+        "total": 21.28,
         "qbInterceptions": 0,
         "fumblesLost": 0,
-        "passingTDs": 0,
+        "passingTDs": 1,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
         "qbRushingYards": 0,
         "longestTD": 0,
-        "totalYards": 0,
+        "totalYards": 195,
         "players": [
           {
             "position": "QB",
@@ -6081,7 +6081,7 @@
             "replacement": null,
             "scoringName": "Josh Allen",
             "playerId": "4984",
-            "points": 0,
+            "points": 5.48,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6091,7 +6091,7 @@
             "replacement": null,
             "scoringName": "Ja'Marr Chase",
             "playerId": "7564",
-            "points": 0,
+            "points": 8,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6101,7 +6101,7 @@
             "replacement": "Michael Mayer",
             "scoringName": "Michael Mayer",
             "playerId": "9482",
-            "points": 0,
+            "points": 2.7,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6111,7 +6111,7 @@
             "replacement": null,
             "scoringName": "Saquon Barkley",
             "playerId": "4866",
-            "points": 0,
+            "points": 5.1,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -6119,16 +6119,16 @@
       },
       "3": {
         "team": "Man, You Gotta be Fast to Play Defense",
-        "total": 0,
-        "qbInterceptions": 0,
+        "total": 80.08,
+        "qbInterceptions": 1,
         "fumblesLost": 0,
-        "passingTDs": 0,
+        "passingTDs": 3,
         "tightEndTDs": 0,
-        "runningBackTDs": 0,
-        "qbRushingTDs": 0,
-        "qbRushingYards": 0,
-        "longestTD": 0,
-        "totalYards": 0,
+        "runningBackTDs": 1,
+        "qbRushingTDs": 1,
+        "qbRushingYards": 57,
+        "longestTD": 89,
+        "totalYards": 554,
         "players": [
           {
             "position": "QB",
@@ -6136,7 +6136,7 @@
             "replacement": null,
             "scoringName": "Justin Herbert",
             "playerId": "6797",
-            "points": 0,
+            "points": 33.58,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6146,7 +6146,7 @@
             "replacement": null,
             "scoringName": "Jaxon Smith-Njigba",
             "playerId": "9488",
-            "points": 0,
+            "points": 35.1,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6156,7 +6156,7 @@
             "replacement": null,
             "scoringName": "Sam LaPorta",
             "playerId": "10859",
-            "points": 0,
+            "points": 2.8,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6166,7 +6166,7 @@
             "replacement": null,
             "scoringName": "Derrick Henry",
             "playerId": "3198",
-            "points": 0,
+            "points": 8.6,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -6174,16 +6174,16 @@
       },
       "4": {
         "team": "The Roadrunners",
-        "total": 0,
-        "qbInterceptions": 0,
+        "total": 29.98,
+        "qbInterceptions": 1,
         "fumblesLost": 0,
-        "passingTDs": 0,
+        "passingTDs": 2,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
-        "qbRushingYards": 0,
-        "longestTD": 0,
-        "totalYards": 0,
+        "qbRushingYards": 20,
+        "longestTD": 58,
+        "totalYards": 303,
         "players": [
           {
             "position": "QB",
@@ -6191,7 +6191,7 @@
             "replacement": null,
             "scoringName": "Caleb Williams",
             "playerId": "11560",
-            "points": 0,
+            "points": 17.88,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6201,7 +6201,7 @@
             "replacement": null,
             "scoringName": "Luther Burden III",
             "playerId": "12519",
-            "points": 0,
+            "points": 12.1,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6229,16 +6229,16 @@
       },
       "5": {
         "team": "The Banana Crew",
-        "total": 0,
+        "total": 8.18,
         "qbInterceptions": 0,
         "fumblesLost": 0,
-        "passingTDs": 0,
+        "passingTDs": 1,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
         "qbRushingYards": 0,
         "longestTD": 0,
-        "totalYards": 0,
+        "totalYards": 64,
         "players": [
           {
             "position": "QB",
@@ -6246,7 +6246,7 @@
             "replacement": null,
             "scoringName": "Josh Allen",
             "playerId": "4984",
-            "points": 0,
+            "points": 5.48,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6266,7 +6266,7 @@
             "replacement": "Michael Mayer",
             "scoringName": "Michael Mayer",
             "playerId": "9482",
-            "points": 0,
+            "points": 2.7,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6284,16 +6284,16 @@
       },
       "6": {
         "team": "The Wrecking Crew",
-        "total": 0,
+        "total": 50.78,
         "qbInterceptions": 0,
-        "fumblesLost": 0,
+        "fumblesLost": 1,
         "passingTDs": 0,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
-        "qbRushingTDs": 0,
-        "qbRushingYards": 0,
-        "longestTD": 0,
-        "totalYards": 0,
+        "qbRushingTDs": 1,
+        "qbRushingYards": 20,
+        "longestTD": 89,
+        "totalYards": 408,
         "players": [
           {
             "position": "QB",
@@ -6301,7 +6301,7 @@
             "replacement": null,
             "scoringName": "Joe Burrow",
             "playerId": "6770",
-            "points": 0,
+            "points": 15.68,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6311,7 +6311,7 @@
             "replacement": null,
             "scoringName": "Jaxon Smith-Njigba",
             "playerId": "9488",
-            "points": 0,
+            "points": 35.1,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6339,16 +6339,16 @@
       },
       "7": {
         "team": "aMerrickan Football 1",
-        "total": 0,
+        "total": 16.18,
         "qbInterceptions": 0,
         "fumblesLost": 0,
-        "passingTDs": 0,
+        "passingTDs": 1,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
         "qbRushingYards": 0,
         "longestTD": 0,
-        "totalYards": 0,
+        "totalYards": 144,
         "players": [
           {
             "position": "QB",
@@ -6356,7 +6356,7 @@
             "replacement": null,
             "scoringName": "Josh Allen",
             "playerId": "4984",
-            "points": 0,
+            "points": 5.48,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6366,7 +6366,7 @@
             "replacement": null,
             "scoringName": "Ja'Marr Chase",
             "playerId": "7564",
-            "points": 0,
+            "points": 8,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6376,7 +6376,7 @@
             "replacement": "Michael Mayer",
             "scoringName": "Michael Mayer",
             "playerId": "9482",
-            "points": 0,
+            "points": 2.7,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6394,16 +6394,16 @@
       },
       "8": {
         "team": "aMerrickan Football 2",
-        "total": 4.82,
+        "total": 20.92,
         "qbInterceptions": 2,
         "fumblesLost": 0,
         "passingTDs": 0,
         "tightEndTDs": 0,
-        "runningBackTDs": 0,
+        "runningBackTDs": 1,
         "qbRushingTDs": 0,
         "qbRushingYards": 3,
-        "longestTD": 0,
-        "totalYards": 166,
+        "longestTD": 1,
+        "totalYards": 267,
         "players": [
           {
             "position": "QB",
@@ -6421,7 +6421,7 @@
             "replacement": "Konata Mumpfield",
             "scoringName": "Konata Mumpfield",
             "playerId": "12718",
-            "points": 0,
+            "points": 4.7,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6441,7 +6441,7 @@
             "replacement": null,
             "scoringName": "Bijan Robinson",
             "playerId": "9509",
-            "points": 0,
+            "points": 11.4,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -6449,7 +6449,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-11T10:25:00.737Z",
+  "updatedAt": "2026-12-14T02:13:17.893Z",
   "finalizedThroughWeek": 13,
   "finalizedPlayoffWeeks": []
 }
