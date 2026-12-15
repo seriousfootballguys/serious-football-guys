@@ -20,9 +20,9 @@ async function start() {
     league = await loadJSON("./league.json");
 
     try {
-      scores = await loadJSON(
-        "https://raw.githubusercontent.com/seriousfootballguys/serious-football-guys/main/scores.json"
-      ).catch(() => loadJSON("./scores.json"));
+      scores = await loadJSON("./scores.json").catch(() =>
+        loadJSON("https://raw.githubusercontent.com/seriousfootballguys/serious-football-guys/main/scores.json")
+      );
     } catch {
       scores = null;
     }
