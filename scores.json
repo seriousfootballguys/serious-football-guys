@@ -155,7 +155,7 @@
     "15": {
       "1": 0,
       "2": 0,
-      "3": 7.06,
+      "3": 20.44,
       "4": 0,
       "5": 0,
       "6": 0,
@@ -6571,16 +6571,16 @@
       },
       "3": {
         "team": "Man, You Gotta be Fast to Play Defense",
-        "total": 7.06,
+        "total": 20.44,
         "qbInterceptions": 0,
         "fumblesLost": 0,
-        "passingTDs": 1,
+        "passingTDs": 2,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
-        "qbRushingYards": 1,
+        "qbRushingYards": 8,
         "longestTD": 0,
-        "totalYards": 75,
+        "totalYards": 299,
         "players": [
           {
             "position": "QB",
@@ -6588,7 +6588,7 @@
             "replacement": null,
             "scoringName": "Justin Herbert",
             "playerId": "6797",
-            "points": 7.06,
+            "points": 20.44,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6901,7 +6901,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-18T01:40:54.070Z",
+  "updatedAt": "2026-12-18T07:15:15.219Z",
   "finalizedThroughWeek": 13,
   "finalizedPlayoffWeeks": [
     14
