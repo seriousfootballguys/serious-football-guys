@@ -153,14 +153,14 @@
       "8": 20.92
     },
     "15": {
-      "1": 33.94,
-      "2": 38.84,
-      "3": 33.24,
+      "1": 41.04,
+      "2": 55.24,
+      "3": 43.34,
       "4": 59.24,
       "5": 31.54,
-      "6": 19.3,
-      "7": 33.24,
-      "8": 2.4
+      "6": 29.68,
+      "7": 49.64,
+      "8": 12.5
     }
   },
   "details": {
@@ -6461,16 +6461,16 @@
     "15": {
       "1": {
         "team": "Jordan Love Eats at McDonald's a Lot",
-        "total": 33.94,
+        "total": 41.04,
         "qbInterceptions": 0,
-        "fumblesLost": 0,
+        "fumblesLost": 1,
         "passingTDs": 1,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 1,
         "qbRushingYards": 48,
         "longestTD": 24,
-        "totalYards": 474,
+        "totalYards": 555,
         "players": [
           {
             "position": "QB",
@@ -6508,7 +6508,7 @@
             "replacement": null,
             "scoringName": "Bijan Robinson",
             "playerId": "9509",
-            "points": 2.4,
+            "points": 9.5,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -6516,7 +6516,7 @@
       },
       "2": {
         "team": "The Sparklers",
-        "total": 38.84,
+        "total": 55.24,
         "qbInterceptions": 1,
         "fumblesLost": 0,
         "passingTDs": 4,
@@ -6524,8 +6524,8 @@
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
         "qbRushingYards": 47,
-        "longestTD": 0,
-        "totalYards": 416,
+        "longestTD": 28,
+        "totalYards": 520,
         "players": [
           {
             "position": "QB",
@@ -6543,7 +6543,7 @@
             "replacement": null,
             "scoringName": "Ja'Marr Chase",
             "playerId": "7564",
-            "points": 1.7,
+            "points": 18.1,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6571,16 +6571,16 @@
       },
       "3": {
         "team": "Man, You Gotta be Fast to Play Defense",
-        "total": 33.24,
+        "total": 43.34,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 2,
         "tightEndTDs": 0,
-        "runningBackTDs": 0,
+        "runningBackTDs": 1,
         "qbRushingTDs": 0,
         "qbRushingYards": 8,
         "longestTD": 15,
-        "totalYards": 367,
+        "totalYards": 408,
         "players": [
           {
             "position": "QB",
@@ -6618,7 +6618,7 @@
             "replacement": null,
             "scoringName": "Derrick Henry",
             "playerId": "3198",
-            "points": 0.3,
+            "points": 10.4,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -6736,16 +6736,16 @@
       },
       "6": {
         "team": "The Wrecking Crew",
-        "total": 19.3,
-        "qbInterceptions": 0,
+        "total": 29.68,
+        "qbInterceptions": 1,
         "fumblesLost": 0,
-        "passingTDs": 1,
+        "passingTDs": 2,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
-        "qbRushingYards": 0,
+        "qbRushingYards": -1,
         "longestTD": 15,
-        "totalYards": 135,
+        "totalYards": 321,
         "players": [
           {
             "position": "QB",
@@ -6753,7 +6753,7 @@
             "replacement": null,
             "scoringName": "Joe Burrow",
             "playerId": "6770",
-            "points": 6.8,
+            "points": 17.18,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6791,7 +6791,7 @@
       },
       "7": {
         "team": "aMerrickan Football 1",
-        "total": 33.24,
+        "total": 49.64,
         "qbInterceptions": 1,
         "fumblesLost": 0,
         "passingTDs": 4,
@@ -6799,8 +6799,8 @@
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
         "qbRushingYards": 47,
-        "longestTD": 0,
-        "totalYards": 360,
+        "longestTD": 28,
+        "totalYards": 464,
         "players": [
           {
             "position": "QB",
@@ -6818,7 +6818,7 @@
             "replacement": null,
             "scoringName": "Ja'Marr Chase",
             "playerId": "7564",
-            "points": 1.7,
+            "points": 18.1,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6846,16 +6846,16 @@
       },
       "8": {
         "team": "aMerrickan Football 2",
-        "total": 2.4,
+        "total": 12.5,
         "qbInterceptions": 0,
-        "fumblesLost": 0,
+        "fumblesLost": 1,
         "passingTDs": 0,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
         "qbRushingYards": 0,
         "longestTD": 0,
-        "totalYards": 24,
+        "totalYards": 135,
         "players": [
           {
             "position": "QB",
@@ -6873,7 +6873,7 @@
             "replacement": "Konata Mumpfield",
             "scoringName": "Konata Mumpfield",
             "playerId": "12718",
-            "points": 0,
+            "points": 3,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6893,7 +6893,7 @@
             "replacement": null,
             "scoringName": "Bijan Robinson",
             "playerId": "9509",
-            "points": 2.4,
+            "points": 9.5,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -6901,7 +6901,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-20T18:40:10.118Z",
+  "updatedAt": "2026-12-20T21:56:17.141Z",
   "finalizedThroughWeek": 13,
   "finalizedPlayoffWeeks": [
     14
