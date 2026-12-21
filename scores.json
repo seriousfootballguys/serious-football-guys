@@ -154,13 +154,13 @@
     },
     "15": {
       "1": 41.04,
-      "2": 55.24,
+      "2": 57.04,
       "3": 43.34,
       "4": 59.24,
-      "5": 31.54,
-      "6": 29.68,
-      "7": 49.64,
-      "8": 12.5
+      "5": 42.34,
+      "6": 36.78,
+      "7": 51.44,
+      "8": 27.5
     }
   },
   "details": {
@@ -6516,7 +6516,7 @@
       },
       "2": {
         "team": "The Sparklers",
-        "total": 55.24,
+        "total": 57.04,
         "qbInterceptions": 1,
         "fumblesLost": 0,
         "passingTDs": 4,
@@ -6525,7 +6525,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 47,
         "longestTD": 28,
-        "totalYards": 520,
+        "totalYards": 538,
         "players": [
           {
             "position": "QB",
@@ -6553,7 +6553,7 @@
             "replacement": "Michael Mayer",
             "scoringName": "Michael Mayer",
             "playerId": "9482",
-            "points": 0,
+            "points": 1.8,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6681,7 +6681,7 @@
       },
       "5": {
         "team": "The Banana Crew",
-        "total": 31.54,
+        "total": 42.34,
         "qbInterceptions": 1,
         "fumblesLost": 0,
         "passingTDs": 4,
@@ -6690,7 +6690,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 47,
         "longestTD": 0,
-        "totalYards": 343,
+        "totalYards": 451,
         "players": [
           {
             "position": "QB",
@@ -6708,7 +6708,7 @@
             "replacement": null,
             "scoringName": "George Pickens",
             "playerId": "8137",
-            "points": 0,
+            "points": 9,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6718,7 +6718,7 @@
             "replacement": "Michael Mayer",
             "scoringName": "Michael Mayer",
             "playerId": "9482",
-            "points": 0,
+            "points": 1.8,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6736,7 +6736,7 @@
       },
       "6": {
         "team": "The Wrecking Crew",
-        "total": 29.68,
+        "total": 36.78,
         "qbInterceptions": 1,
         "fumblesLost": 0,
         "passingTDs": 2,
@@ -6745,7 +6745,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": -1,
         "longestTD": 15,
-        "totalYards": 321,
+        "totalYards": 392,
         "players": [
           {
             "position": "QB",
@@ -6773,7 +6773,7 @@
             "replacement": null,
             "scoringName": "Trey McBride",
             "playerId": "8130",
-            "points": 0,
+            "points": 7.1,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6791,7 +6791,7 @@
       },
       "7": {
         "team": "aMerrickan Football 1",
-        "total": 49.64,
+        "total": 51.44,
         "qbInterceptions": 1,
         "fumblesLost": 0,
         "passingTDs": 4,
@@ -6800,7 +6800,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 47,
         "longestTD": 28,
-        "totalYards": 464,
+        "totalYards": 482,
         "players": [
           {
             "position": "QB",
@@ -6828,7 +6828,7 @@
             "replacement": "Michael Mayer",
             "scoringName": "Michael Mayer",
             "playerId": "9482",
-            "points": 0,
+            "points": 1.8,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6846,7 +6846,7 @@
       },
       "8": {
         "team": "aMerrickan Football 2",
-        "total": 12.5,
+        "total": 27.5,
         "qbInterceptions": 0,
         "fumblesLost": 1,
         "passingTDs": 0,
@@ -6854,8 +6854,8 @@
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
         "qbRushingYards": 0,
-        "longestTD": 0,
-        "totalYards": 135,
+        "longestTD": 3,
+        "totalYards": 225,
         "players": [
           {
             "position": "QB",
@@ -6873,7 +6873,7 @@
             "replacement": "Konata Mumpfield",
             "scoringName": "Konata Mumpfield",
             "playerId": "12718",
-            "points": 3,
+            "points": 10.9,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6883,7 +6883,7 @@
             "replacement": null,
             "scoringName": "Trey McBride",
             "playerId": "8130",
-            "points": 0,
+            "points": 7.1,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6901,7 +6901,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-20T21:56:17.141Z",
+  "updatedAt": "2026-12-21T00:58:41.332Z",
   "finalizedThroughWeek": 13,
   "finalizedPlayoffWeeks": [
     14
