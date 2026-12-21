@@ -153,13 +153,13 @@
       "8": 20.92
     },
     "15": {
-      "1": 41.04,
+      "1": 52.44,
       "2": 57.04,
-      "3": 43.34,
+      "3": 44.64,
       "4": 59.24,
-      "5": 42.34,
+      "5": 69.54,
       "6": 36.78,
-      "7": 51.44,
+      "7": 78.64,
       "8": 27.5
     }
   },
@@ -6461,7 +6461,7 @@
     "15": {
       "1": {
         "team": "Jordan Love Eats at McDonald's a Lot",
-        "total": 41.04,
+        "total": 52.44,
         "qbInterceptions": 0,
         "fumblesLost": 1,
         "passingTDs": 1,
@@ -6470,7 +6470,7 @@
         "qbRushingTDs": 1,
         "qbRushingYards": 48,
         "longestTD": 24,
-        "totalYards": 555,
+        "totalYards": 609,
         "players": [
           {
             "position": "QB",
@@ -6488,7 +6488,7 @@
             "replacement": null,
             "scoringName": "Justin Jefferson",
             "playerId": "6794",
-            "points": 0,
+            "points": 11.4,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6571,7 +6571,7 @@
       },
       "3": {
         "team": "Man, You Gotta be Fast to Play Defense",
-        "total": 43.34,
+        "total": 44.64,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 2,
@@ -6580,7 +6580,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 8,
         "longestTD": 15,
-        "totalYards": 408,
+        "totalYards": 421,
         "players": [
           {
             "position": "QB",
@@ -6608,7 +6608,7 @@
             "replacement": null,
             "scoringName": "Sam LaPorta",
             "playerId": "10859",
-            "points": 0,
+            "points": 1.3,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6681,16 +6681,16 @@
       },
       "5": {
         "team": "The Banana Crew",
-        "total": 42.34,
+        "total": 69.54,
         "qbInterceptions": 1,
         "fumblesLost": 0,
         "passingTDs": 4,
         "tightEndTDs": 0,
-        "runningBackTDs": 0,
+        "runningBackTDs": 2,
         "qbRushingTDs": 0,
         "qbRushingYards": 47,
-        "longestTD": 0,
-        "totalYards": 451,
+        "longestTD": 57,
+        "totalYards": 603,
         "players": [
           {
             "position": "QB",
@@ -6728,7 +6728,7 @@
             "replacement": null,
             "scoringName": "Jahmyr Gibbs",
             "playerId": "9221",
-            "points": 0,
+            "points": 27.2,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -6791,16 +6791,16 @@
       },
       "7": {
         "team": "aMerrickan Football 1",
-        "total": 51.44,
+        "total": 78.64,
         "qbInterceptions": 1,
         "fumblesLost": 0,
         "passingTDs": 4,
         "tightEndTDs": 0,
-        "runningBackTDs": 0,
+        "runningBackTDs": 2,
         "qbRushingTDs": 0,
         "qbRushingYards": 47,
-        "longestTD": 28,
-        "totalYards": 482,
+        "longestTD": 57,
+        "totalYards": 634,
         "players": [
           {
             "position": "QB",
@@ -6838,7 +6838,7 @@
             "replacement": null,
             "scoringName": "Jahmyr Gibbs",
             "playerId": "9221",
-            "points": 0,
+            "points": 27.2,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -6901,7 +6901,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-21T00:58:41.332Z",
+  "updatedAt": "2026-12-21T07:05:49.586Z",
   "finalizedThroughWeek": 13,
   "finalizedPlayoffWeeks": [
     14
