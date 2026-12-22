@@ -160,7 +160,7 @@
       "5": 69.54,
       "6": 36.78,
       "7": 78.64,
-      "8": 38.74
+      "8": 44.9
     }
   },
   "details": {
@@ -6846,16 +6846,16 @@
       },
       "8": {
         "team": "aMerrickan Football 2",
-        "total": 38.74,
+        "total": 44.9,
         "qbInterceptions": 0,
         "fumblesLost": 2,
-        "passingTDs": 1,
+        "passingTDs": 2,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
         "qbRushingYards": 2,
         "longestTD": 3,
-        "totalYards": 428,
+        "totalYards": 482,
         "players": [
           {
             "position": "QB",
@@ -6863,7 +6863,7 @@
             "replacement": "Tommy DeVito",
             "scoringName": "Tommy DeVito",
             "playerId": "11292",
-            "points": 11.24,
+            "points": 17.4,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6901,9 +6901,10 @@
       }
     }
   },
-  "updatedAt": "2026-12-22T03:59:05.122Z",
+  "updatedAt": "2026-12-22T11:19:50.147Z",
   "finalizedThroughWeek": 13,
   "finalizedPlayoffWeeks": [
-    14
+    14,
+    15
   ]
 }
