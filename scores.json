@@ -163,10 +163,10 @@
       "8": 44.9
     },
     "16": {
-      "1": 0,
+      "1": 10.8,
       "2": 0,
       "3": 0,
-      "4": 0,
+      "4": 33,
       "5": 0,
       "6": 0,
       "7": 0,
@@ -6913,16 +6913,16 @@
     "16": {
       "1": {
         "team": "Jordan Love Eats at McDonald's a Lot",
-        "total": 0,
+        "total": 10.8,
         "qbInterceptions": 0,
-        "fumblesLost": 0,
-        "passingTDs": 0,
+        "fumblesLost": 1,
+        "passingTDs": 1,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
-        "qbRushingYards": 0,
+        "qbRushingYards": 8,
         "longestTD": 0,
-        "totalYards": 0,
+        "totalYards": 150,
         "players": [
           {
             "position": "QB",
@@ -6930,7 +6930,7 @@
             "replacement": null,
             "scoringName": "Caleb Williams",
             "playerId": "11560",
-            "points": 0,
+            "points": 8.6,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6950,7 +6950,7 @@
             "replacement": null,
             "scoringName": "Colston Loveland",
             "playerId": "12517",
-            "points": 0,
+            "points": 2.2,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7078,16 +7078,16 @@
       },
       "4": {
         "team": "The Roadrunners",
-        "total": 0,
+        "total": 33,
         "qbInterceptions": 0,
-        "fumblesLost": 0,
-        "passingTDs": 0,
+        "fumblesLost": 1,
+        "passingTDs": 1,
         "tightEndTDs": 0,
-        "runningBackTDs": 0,
+        "runningBackTDs": 2,
         "qbRushingTDs": 0,
-        "qbRushingYards": 0,
-        "longestTD": 0,
-        "totalYards": 0,
+        "qbRushingYards": 8,
+        "longestTD": 19,
+        "totalYards": 252,
         "players": [
           {
             "position": "QB",
@@ -7095,7 +7095,7 @@
             "replacement": null,
             "scoringName": "Caleb Williams",
             "playerId": "11560",
-            "points": 0,
+            "points": 8.6,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7105,7 +7105,7 @@
             "replacement": null,
             "scoringName": "Luther Burden III",
             "playerId": "12519",
-            "points": 0,
+            "points": 2.2,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7115,7 +7115,7 @@
             "replacement": "Colston Loveland",
             "scoringName": "Colston Loveland",
             "playerId": "12517",
-            "points": 0,
+            "points": 2.2,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7125,7 +7125,7 @@
             "replacement": null,
             "scoringName": "D'Andre Swift",
             "playerId": "6790",
-            "points": 0,
+            "points": 20,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -7353,7 +7353,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-25T01:43:00.907Z",
+  "updatedAt": "2026-12-25T20:54:55.352Z",
   "finalizedThroughWeek": 13,
   "finalizedPlayoffWeeks": [
     14,
