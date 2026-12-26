@@ -163,13 +163,13 @@
       "8": 44.9
     },
     "16": {
-      "1": 10.8,
-      "2": 0,
+      "1": 10.6,
+      "2": 26.14,
       "3": 0,
-      "4": 33,
-      "5": 0,
+      "4": 32.8,
+      "5": 26.14,
       "6": 0,
-      "7": 0,
+      "7": 26.14,
       "8": 0
     }
   },
@@ -6913,16 +6913,16 @@
     "16": {
       "1": {
         "team": "Jordan Love Eats at McDonald's a Lot",
-        "total": 10.8,
+        "total": 10.6,
         "qbInterceptions": 0,
         "fumblesLost": 1,
         "passingTDs": 1,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
-        "qbRushingYards": 8,
+        "qbRushingYards": 6,
         "longestTD": 0,
-        "totalYards": 150,
+        "totalYards": 148,
         "players": [
           {
             "position": "QB",
@@ -6930,7 +6930,7 @@
             "replacement": null,
             "scoringName": "Caleb Williams",
             "playerId": "11560",
-            "points": 8.6,
+            "points": 8.4,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -6968,16 +6968,16 @@
       },
       "2": {
         "team": "The Sparklers",
-        "total": 0,
+        "total": 26.14,
         "qbInterceptions": 0,
         "fumblesLost": 0,
-        "passingTDs": 0,
+        "passingTDs": 3,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
-        "qbRushingYards": 0,
+        "qbRushingYards": 25,
         "longestTD": 0,
-        "totalYards": 0,
+        "totalYards": 316,
         "players": [
           {
             "position": "QB",
@@ -6985,7 +6985,7 @@
             "replacement": null,
             "scoringName": "Josh Allen",
             "playerId": "4984",
-            "points": 0,
+            "points": 26.14,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7078,16 +7078,16 @@
       },
       "4": {
         "team": "The Roadrunners",
-        "total": 33,
+        "total": 32.8,
         "qbInterceptions": 0,
         "fumblesLost": 1,
         "passingTDs": 1,
         "tightEndTDs": 0,
         "runningBackTDs": 2,
         "qbRushingTDs": 0,
-        "qbRushingYards": 8,
+        "qbRushingYards": 6,
         "longestTD": 19,
-        "totalYards": 252,
+        "totalYards": 250,
         "players": [
           {
             "position": "QB",
@@ -7095,7 +7095,7 @@
             "replacement": null,
             "scoringName": "Caleb Williams",
             "playerId": "11560",
-            "points": 8.6,
+            "points": 8.4,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7133,16 +7133,16 @@
       },
       "5": {
         "team": "The Banana Crew",
-        "total": 0,
+        "total": 26.14,
         "qbInterceptions": 0,
         "fumblesLost": 0,
-        "passingTDs": 0,
+        "passingTDs": 3,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
-        "qbRushingYards": 0,
+        "qbRushingYards": 25,
         "longestTD": 0,
-        "totalYards": 0,
+        "totalYards": 316,
         "players": [
           {
             "position": "QB",
@@ -7150,7 +7150,7 @@
             "replacement": null,
             "scoringName": "Josh Allen",
             "playerId": "4984",
-            "points": 0,
+            "points": 26.14,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7243,16 +7243,16 @@
       },
       "7": {
         "team": "aMerrickan Football 1",
-        "total": 0,
+        "total": 26.14,
         "qbInterceptions": 0,
         "fumblesLost": 0,
-        "passingTDs": 0,
+        "passingTDs": 3,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
-        "qbRushingYards": 0,
+        "qbRushingYards": 25,
         "longestTD": 0,
-        "totalYards": 0,
+        "totalYards": 316,
         "players": [
           {
             "position": "QB",
@@ -7260,7 +7260,7 @@
             "replacement": null,
             "scoringName": "Josh Allen",
             "playerId": "4984",
-            "points": 0,
+            "points": 26.14,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7353,7 +7353,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-25T20:54:55.352Z",
+  "updatedAt": "2026-12-26T00:55:21.865Z",
   "finalizedThroughWeek": 13,
   "finalizedPlayoffWeeks": [
     14,
