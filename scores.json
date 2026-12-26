@@ -164,12 +164,12 @@
     },
     "16": {
       "1": 10.6,
-      "2": 26.14,
+      "2": 26.64,
       "3": 18.2,
       "4": 32.8,
       "5": 26.14,
-      "6": 18.2,
-      "7": 26.14,
+      "6": 24.28,
+      "7": 26.64,
       "8": 7.3
     }
   },
@@ -6968,7 +6968,7 @@
       },
       "2": {
         "team": "The Sparklers",
-        "total": 26.14,
+        "total": 26.64,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 3,
@@ -6977,7 +6977,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 25,
         "longestTD": 0,
-        "totalYards": 316,
+        "totalYards": 321,
         "players": [
           {
             "position": "QB",
@@ -6995,7 +6995,7 @@
             "replacement": null,
             "scoringName": "Ja'Marr Chase",
             "playerId": "7564",
-            "points": 0,
+            "points": 0.5,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7188,16 +7188,16 @@
       },
       "6": {
         "team": "The Wrecking Crew",
-        "total": 18.2,
+        "total": 24.28,
         "qbInterceptions": 0,
         "fumblesLost": 0,
-        "passingTDs": 0,
+        "passingTDs": 1,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
         "qbRushingYards": 0,
         "longestTD": 29,
-        "totalYards": 122,
+        "totalYards": 174,
         "players": [
           {
             "position": "QB",
@@ -7205,7 +7205,7 @@
             "replacement": null,
             "scoringName": "Joe Burrow",
             "playerId": "6770",
-            "points": 0,
+            "points": 6.08,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7243,7 +7243,7 @@
       },
       "7": {
         "team": "aMerrickan Football 1",
-        "total": 26.14,
+        "total": 26.64,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 3,
@@ -7252,7 +7252,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 25,
         "longestTD": 0,
-        "totalYards": 316,
+        "totalYards": 321,
         "players": [
           {
             "position": "QB",
@@ -7270,7 +7270,7 @@
             "replacement": null,
             "scoringName": "Ja'Marr Chase",
             "playerId": "7564",
-            "points": 0,
+            "points": 0.5,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7353,7 +7353,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-26T07:00:12.104Z",
+  "updatedAt": "2026-12-26T22:29:57.294Z",
   "finalizedThroughWeek": 13,
   "finalizedPlayoffWeeks": [
     14,
