@@ -165,12 +165,12 @@
     "16": {
       "1": 16.5,
       "2": 35.14,
-      "3": 18.2,
+      "3": 28.28,
       "4": 32.8,
       "5": 26.14,
-      "6": 39.68,
+      "6": 51.88,
       "7": 35.14,
-      "8": 7.3
+      "8": 10.66
     }
   },
   "details": {
@@ -7023,16 +7023,16 @@
       },
       "3": {
         "team": "Man, You Gotta be Fast to Play Defense",
-        "total": 18.2,
+        "total": 28.28,
         "qbInterceptions": 0,
         "fumblesLost": 0,
-        "passingTDs": 0,
+        "passingTDs": 1,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
-        "qbRushingYards": 0,
+        "qbRushingYards": 3,
         "longestTD": 29,
-        "totalYards": 122,
+        "totalYards": 262,
         "players": [
           {
             "position": "QB",
@@ -7040,7 +7040,7 @@
             "replacement": null,
             "scoringName": "Justin Herbert",
             "playerId": "6797",
-            "points": 0,
+            "points": 9.58,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7070,7 +7070,7 @@
             "replacement": null,
             "scoringName": "Derrick Henry",
             "playerId": "3198",
-            "points": 0,
+            "points": 0.5,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -7188,16 +7188,16 @@
       },
       "6": {
         "team": "The Wrecking Crew",
-        "total": 39.68,
+        "total": 51.88,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 4,
         "tightEndTDs": 0,
-        "runningBackTDs": 0,
+        "runningBackTDs": 1,
         "qbRushingTDs": 0,
         "qbRushingYards": 8,
         "longestTD": 29,
-        "totalYards": 247,
+        "totalYards": 309,
         "players": [
           {
             "position": "QB",
@@ -7225,7 +7225,7 @@
             "replacement": null,
             "scoringName": "Trey McBride",
             "playerId": "8130",
-            "points": 0,
+            "points": 2.2,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7235,7 +7235,7 @@
             "replacement": "Ollie Gordon",
             "scoringName": "Ollie Gordon",
             "playerId": "12495",
-            "points": 0,
+            "points": 10,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -7298,7 +7298,7 @@
       },
       "8": {
         "team": "aMerrickan Football 2",
-        "total": 7.3,
+        "total": 10.66,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 0,
@@ -7307,7 +7307,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 0,
         "longestTD": 0,
-        "totalYards": 73,
+        "totalYards": 124,
         "players": [
           {
             "position": "QB",
@@ -7315,7 +7315,7 @@
             "replacement": "Tommy DeVito",
             "scoringName": "Tommy DeVito",
             "playerId": "11292",
-            "points": 0,
+            "points": 1.16,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7335,7 +7335,7 @@
             "replacement": null,
             "scoringName": "Trey McBride",
             "playerId": "8130",
-            "points": 0,
+            "points": 2.2,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7353,7 +7353,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-27T07:56:39.547Z",
+  "updatedAt": "2026-12-27T19:49:17.930Z",
   "finalizedThroughWeek": 13,
   "finalizedPlayoffWeeks": [
     14,
