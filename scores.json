@@ -165,12 +165,12 @@
     "16": {
       "1": 16.5,
       "2": 35.14,
-      "3": 28.28,
+      "3": 39.52,
       "4": 32.8,
       "5": 26.14,
-      "6": 51.88,
+      "6": 54.68,
       "7": 35.14,
-      "8": 10.66
+      "8": 11.46
     }
   },
   "details": {
@@ -7023,16 +7023,16 @@
       },
       "3": {
         "team": "Man, You Gotta be Fast to Play Defense",
-        "total": 28.28,
+        "total": 39.52,
         "qbInterceptions": 0,
-        "fumblesLost": 0,
+        "fumblesLost": 1,
         "passingTDs": 1,
         "tightEndTDs": 0,
         "runningBackTDs": 0,
-        "qbRushingTDs": 0,
-        "qbRushingYards": 3,
+        "qbRushingTDs": 1,
+        "qbRushingYards": 14,
         "longestTD": 29,
-        "totalYards": 262,
+        "totalYards": 373,
         "players": [
           {
             "position": "QB",
@@ -7040,7 +7040,7 @@
             "replacement": null,
             "scoringName": "Justin Herbert",
             "playerId": "6797",
-            "points": 9.58,
+            "points": 19.92,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7070,7 +7070,7 @@
             "replacement": null,
             "scoringName": "Derrick Henry",
             "playerId": "3198",
-            "points": 0.5,
+            "points": 1.4,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -7188,7 +7188,7 @@
       },
       "6": {
         "team": "The Wrecking Crew",
-        "total": 51.88,
+        "total": 54.68,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 4,
@@ -7197,7 +7197,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 8,
         "longestTD": 29,
-        "totalYards": 309,
+        "totalYards": 337,
         "players": [
           {
             "position": "QB",
@@ -7235,7 +7235,7 @@
             "replacement": "Ollie Gordon",
             "scoringName": "Ollie Gordon",
             "playerId": "12495",
-            "points": 10,
+            "points": 12.8,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           }
@@ -7298,7 +7298,7 @@
       },
       "8": {
         "team": "aMerrickan Football 2",
-        "total": 10.66,
+        "total": 11.46,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 0,
@@ -7307,7 +7307,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 0,
         "longestTD": 0,
-        "totalYards": 124,
+        "totalYards": 144,
         "players": [
           {
             "position": "QB",
@@ -7315,7 +7315,7 @@
             "replacement": "Tommy DeVito",
             "scoringName": "Tommy DeVito",
             "playerId": "11292",
-            "points": 1.16,
+            "points": 1.96,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7353,7 +7353,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-27T19:49:17.930Z",
+  "updatedAt": "2026-12-27T23:20:09.553Z",
   "finalizedThroughWeek": 13,
   "finalizedPlayoffWeeks": [
     14,
