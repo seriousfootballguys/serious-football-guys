@@ -163,7 +163,7 @@
       "8": 44.9
     },
     "16": {
-      "1": 13,
+      "1": 16.5,
       "2": 35.14,
       "3": 18.2,
       "4": 32.8,
@@ -6913,7 +6913,7 @@
     "16": {
       "1": {
         "team": "Jordan Love Eats at McDonald's a Lot",
-        "total": 13,
+        "total": 16.5,
         "qbInterceptions": 0,
         "fumblesLost": 1,
         "passingTDs": 1,
@@ -6922,7 +6922,7 @@
         "qbRushingTDs": 0,
         "qbRushingYards": 6,
         "longestTD": 0,
-        "totalYards": 172,
+        "totalYards": 207,
         "players": [
           {
             "position": "QB",
@@ -6940,7 +6940,7 @@
             "replacement": null,
             "scoringName": "Justin Jefferson",
             "playerId": "6794",
-            "points": 2.4,
+            "points": 5.9,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7353,7 +7353,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-27T01:51:05.525Z",
+  "updatedAt": "2026-12-27T07:56:39.547Z",
   "finalizedThroughWeek": 13,
   "finalizedPlayoffWeeks": [
     14,
