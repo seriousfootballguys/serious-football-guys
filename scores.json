@@ -167,7 +167,7 @@
       "2": 35.14,
       "3": 39.52,
       "4": 32.8,
-      "5": 26.14,
+      "5": 43.04,
       "6": 54.68,
       "7": 35.14,
       "8": 11.46
@@ -7133,7 +7133,7 @@
       },
       "5": {
         "team": "The Banana Crew",
-        "total": 26.14,
+        "total": 43.04,
         "qbInterceptions": 0,
         "fumblesLost": 0,
         "passingTDs": 3,
@@ -7141,8 +7141,8 @@
         "runningBackTDs": 0,
         "qbRushingTDs": 0,
         "qbRushingYards": 25,
-        "longestTD": 0,
-        "totalYards": 316,
+        "longestTD": 13,
+        "totalYards": 365,
         "players": [
           {
             "position": "QB",
@@ -7160,7 +7160,7 @@
             "replacement": null,
             "scoringName": "George Pickens",
             "playerId": "8137",
-            "points": 0,
+            "points": 16.9,
             "injuryAddition": null,
             "injuryAdditionPoints": 0
           },
@@ -7353,7 +7353,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-27T23:20:09.553Z",
+  "updatedAt": "2026-12-28T02:59:08.275Z",
   "finalizedThroughWeek": 13,
   "finalizedPlayoffWeeks": [
     14,
